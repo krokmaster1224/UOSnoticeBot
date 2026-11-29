@@ -86,6 +86,7 @@ http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31919&sort=1
 http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31920&sort=1
 http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31922&sort=1
 http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31927&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31929&sort=1
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=1
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=10
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=11

@@ -97,6 +97,12 @@ http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31946&sort=1
 http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31948&sort=1
 http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31949&sort=1
 http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31952&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31953&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31954&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31956&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31957&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31958&sort=1
+http://www.uos.ac.kr/korNotice/view.do?list_id=FA1&seq=31959&sort=1
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=1
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=10
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=11
@@ -104,6 +110,7 @@ https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=12
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=16
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=19
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=2
+https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=20
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=22
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=5
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10012&sort=6
@@ -123,6 +130,7 @@ https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10015&sort=2
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10015&sort=20
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10015&sort=23
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10015&sort=3
+https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10015&sort=6
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10015&sort=7
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=1
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=10
@@ -132,6 +140,7 @@ https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=22
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=24
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=3
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=5
+https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10017&sort=8
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10019&sort=11
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10019&sort=12
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10019&sort=13
@@ -222,8 +231,10 @@ https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10041&sort=11
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10041&sort=12
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10041&sort=13
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10041&sort=14
+https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10041&sort=22
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10041&sort=8
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10047&sort=10
+https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10047&sort=14
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10047&sort=2
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10047&sort=3
 https://www.uos.ac.kr/korNotice/view.do?list_id=FA2&seq=10047&sort=5
